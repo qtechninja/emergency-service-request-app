@@ -1,0 +1,19 @@
+{
+  "name": "Emergency Service Request App",
+  "slug": "emergency-service-request-app",
+  "created_at": "2026-07-02T18:08:35.343Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://emergency-service-request-app-web.onrender.com",
+    "backend_prod": "https://emergency-service-request-app-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
